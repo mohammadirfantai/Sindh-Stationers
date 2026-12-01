@@ -19,12 +19,19 @@
   inset: 0;
   z-index: -3;
 
+  background-image: var(--hero-background);
   background-size: cover;
   background-position: right bottom;
   background-repeat: no-repeat;
 
   transform: scale(1.12);
   transition: transform 1.2s cubic-bezier(0.76, 0, 0.24, 1);
+}
+
+@media (max-width: 767px) {
+  .hero-background {
+    background-image: var(--hero-background-mobile);
+  }
 }
 
 .hero-loaded .hero-background {

@@ -2,11 +2,12 @@
 "use client";
 
 import { useEffect, useRef } from "react";
+import Image from "next/image";
 import "./HowItWorks.css";
 
 import Button from "../components/Button";
 
-import sectionBg from "../assets/images/backgrounds/Section Bg.webp";
+import sectionBg from "../assets/images/backgrounds/Section Bg Optimized.webp";
 import fatherImage from "../assets/images/about/Mohammad Irfan Tai.webp";
 
 import scotchTape from "../assets/images/products/Scotch Tape - Super Yellowish.webp";
@@ -68,7 +69,7 @@ function ProductSelectionVisual() {
     <div className="how-visual how-visual-products">
       {products.map((product) => (
         <div className="selection-product" key={product.name}>
-          <img src={product.image.src} alt={product.name} />
+          <Image src={product.image} alt={product.name} sizes="55px" />
 
           <div className="selection-product-info">
             <span className="selection-product-name">
@@ -113,10 +114,11 @@ function PriceChatVisual() {
       </div>
 
       <div className="chat-incoming">
-        <img
+        <Image
           className="chat-father-avatar"
-          src={fatherImage.src}
+          src={fatherImage}
           alt="Mohammad Irfan Tai"
+          sizes="28px"
         />
 
         <div className="chat-incoming-bubble">
@@ -155,7 +157,7 @@ function OrderTrackerVisual() {
       <div className="order-tracker-divider" />
 
       <div className="order-product-card">
-        <img src={maskingTape.src} alt="Masking Tape" />
+        <Image src={maskingTape} alt="Masking Tape" sizes="74px" />
 
         <div className="order-product-info">
           <span className="order-product-name">

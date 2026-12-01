@@ -1,5 +1,22 @@
 import "../index.css";
+import localFont from "next/font/local";
 import StructuredData from "./StructuredData";
+
+const roslindale = localFont({
+  src: "../assets/fonts/roslindale font/Roslindale-DisplayCondensedMedium-Testing.ttf",
+  weight: "500",
+  style: "normal",
+  display: "swap",
+  variable: "--font-roslindale",
+});
+
+const geist = localFont({
+  src: "../assets/fonts/Geist Font/Geist-Medium.ttf",
+  weight: "500",
+  style: "normal",
+  display: "swap",
+  variable: "--font-geist",
+});
 
 const siteUrl = new URL("https://sindhstationers.com/");
 const pageTitle = "Packing Tape Supplier in Karachi | Sindh Stationers";
@@ -53,14 +70,17 @@ export const metadata = {
 
 export default function RootLayout({ children }) {
   return (
-    <html lang="en">
+    <html lang="en" className={`${roslindale.variable} ${geist.variable}`}>
       <head>
         <script
           dangerouslySetInnerHTML={{
-            __html: `(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+            __html: `(function(w,d,s,l,i){function loadGtm(){w[l]=w[l]||[];w[l].push({'gtm.start':
               new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
               j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
-              'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+              'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);}
+              function scheduleGtm(){if('requestIdleCallback' in w){w.requestIdleCallback(loadGtm,{timeout:2500});}
+              else{w.setTimeout(loadGtm,1000);}}
+              if(d.readyState==='complete'){scheduleGtm();}else{w.addEventListener('load',scheduleGtm,{once:true});}
               })(window,document,'script','dataLayer','GTM-KLM5LM6K');`,
           }}
         />

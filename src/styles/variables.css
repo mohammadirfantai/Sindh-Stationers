@@ -1,6 +1,6 @@
 :root {
-  --font-family-heading: "Roslindale Display Condensed", serif;
-  --font-family-body: "Geist", sans-serif;
+  --font-family-heading: var(--font-roslindale), serif;
+  --font-family-body: var(--font-geist), sans-serif;
   --font-weight-medium: 500;
 
   --type-size-eyebrow: 14px;

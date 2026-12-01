@@ -82,6 +82,8 @@ function BrandsWeSupply() {
               <img
                 src={brand.logo.src}
                 alt={`${brand.name} logo`}
+                width={brand.logo.width}
+                height={brand.logo.height}
               />
             </div>
           ))}

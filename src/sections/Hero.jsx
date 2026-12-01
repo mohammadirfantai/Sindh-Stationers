@@ -7,6 +7,7 @@ import Button from "../components/Button";
 import useLoaderComplete from "../hooks/useLoaderComplete";
 
 import heroBackground from "../assets/images/backgrounds/Hero Background.webp";
+import heroBackgroundMobile from "../assets/images/backgrounds/Hero Background Mobile.webp";
 import mainBox from "../assets/images/hero-boxes/Main-Box.webp";
 
 // Animate heading and eyebrow letter by letter
@@ -64,7 +65,10 @@ function Hero() {
       {/* Background */}
       <div
         className="hero-background"
-        style={{ backgroundImage: `url("${heroBackground.src}")` }}
+        style={{
+          "--hero-background": `url("${heroBackground.src}")`,
+          "--hero-background-mobile": `url("${heroBackgroundMobile.src}")`,
+        }}
       />
 
       <div className="hero-overlay" />

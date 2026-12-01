@@ -50,7 +50,12 @@ function Navbar() {
     <header className={`navbar ${loaderComplete ? "navbar-loaded" : ""}`}>
       <nav className="navbar-container">
         <a href="#home" className="navbar-logo">
-          <img src={lightLogo.src} alt="Sindh Stationers" />
+          <img
+            src={lightLogo.src}
+            alt="Sindh Stationers"
+            width={lightLogo.width}
+            height={lightLogo.height}
+          />
         </a>
 
         <button

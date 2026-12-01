@@ -5,7 +5,7 @@ import { useEffect, useRef, useState } from "react";
 import "./FinalCTA.css";
 import Button from "../components/Button";
 
-import finalCtaBg from "../assets/images/backgrounds/Final CTA Bg.webp";
+import finalCtaBg from "../assets/images/backgrounds/Final CTA Bg Optimized.webp";
 
 function FinalCTA() {
   const sectionRef = useRef(null);

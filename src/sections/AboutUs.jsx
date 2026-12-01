@@ -151,6 +151,7 @@ function AboutUs() {
     <section
       ref={sectionRef}
       className={`about-us ${isVisible ? "about-visible" : ""}`}
+      id="about"
     >
       <div className="about-us-container">
         {/* Main About Content */}

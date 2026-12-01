@@ -34,7 +34,7 @@ const faqItems = [
   {
     question: "How long does delivery take?",
     answer:
-      "Our average delivery time is 1–2 days. The exact time may depend on your area and order.",
+      "Delivery timing can depend on your area and order. Message us on WhatsApp to confirm the expected timing and delivery charges.",
   },
   {
     question: "Where is Sindh Stationers located?",

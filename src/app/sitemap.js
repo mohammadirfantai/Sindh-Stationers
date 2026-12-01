@@ -1,8 +1,12 @@
+import { productSlugs } from "./products/product-data";
+
 export default function sitemap() {
   return [
     {
       url: "https://sindhstationers.com/",
-      lastModified: new Date("2026-11-09T19:40:50.000Z"),
     },
+    ...productSlugs.map((slug) => ({
+      url: `https://sindhstationers.com/products/${slug}`,
+    })),
   ];
 }

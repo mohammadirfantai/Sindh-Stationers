@@ -1,12 +1,14 @@
 
 import "./product-card.css";
 import Image from "next/image";
+import Link from "next/link";
 import Button from "./Button";
 
 function ProductCard({
   name,
   description,
   image,
+  href,
   className = "",
   style,
   index,
@@ -41,7 +43,11 @@ function ProductCard({
 
         <div className="product-card-bottom">
           <div className="product-card-info">
-            <h3 className="product-card-title">{name}</h3>
+            <h3 className="product-card-title">
+              <Link href={href} className="product-card-detail-link">
+                {name}
+              </Link>
+            </h3>
 
             <p className="product-card-description">
               {description}

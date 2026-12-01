@@ -2,9 +2,9 @@ import "../index.css";
 import StructuredData from "./StructuredData";
 
 const siteUrl = new URL("https://sindhstationers.com/");
-const pageTitle = "Sindh Stationers | High Quality Packing Tape Supplier in Karachi";
+const pageTitle = "Packing Tape Supplier in Karachi | Sindh Stationers";
 const pageDescription =
-  "Looking for packing tape in Karachi? Sindh Stationers supplies Scotch tape, double-sided tape, masking tape and stretch film rolls for shops, businesses and everyday use. Contact us on WhatsApp for current prices and available sizes.";
+  "Looking for packing tape in Karachi? Sindh Stationers supplies Scotch tape, double sided tape, masking tape and stretch film. Ask current prices on WhatsApp.";
 
 export const metadata = {
   metadataBase: siteUrl,
@@ -22,8 +22,7 @@ export const metadata = {
   },
   openGraph: {
     title: pageTitle,
-    description:
-      "Quality packing tape and packaging supplies for homes, shops, businesses, and online sellers across Karachi. Ask for current prices on WhatsApp.",
+    description: pageDescription,
     url: "https://sindhstationers.com/",
     siteName: "Sindh Stationers",
     locale: "en_PK",
@@ -34,7 +33,7 @@ export const metadata = {
         width: 1200,
         height: 630,
         type: "image/jpeg",
-        alt: "Sindh Stationers, a high-quality packing tape supplier in Karachi, Pakistan.",
+        alt: "Sindh Stationers packing tape supplier in Karachi, Pakistan.",
       },
     ],
   },
@@ -45,7 +44,7 @@ export const metadata = {
     images: [
       {
         url: "/og-image.jpg",
-        alt: "Sindh Stationers, a high-quality packing tape supplier in Karachi, Pakistan.",
+        alt: "Sindh Stationers packing tape supplier in Karachi, Pakistan.",
       },
     ],
   },

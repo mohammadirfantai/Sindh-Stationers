@@ -54,7 +54,7 @@ function splitWords(text) {
 function Hero() {
   const loaderComplete = useLoaderComplete();
 
-  const heading = "High Quality Packing Tape Made to Keep Things Secure.";
+  const heading = "Packing Tape Supplier in Karachi for Shops & Businesses";
 
   return (
     <section

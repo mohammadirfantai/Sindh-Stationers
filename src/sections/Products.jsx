@@ -6,51 +6,7 @@ import "./Products.css";
 
 import ProductCard from "../components/product-card";
 
-import ScotchYellowish from "../assets/images/products/Scotch Tape - Super Yellowish.webp";
-import ScotchClearBrown from "../assets/images/products/Scotch Tape - Clear OR Brown.webp";
-import FoamTape from "../assets/images/products/Double Sided - Foam Tape.webp";
-import TissueTape from "../assets/images/products/Double Sided - Tissue Tape.webp";
-import MaskingTape from "../assets/images/products/Masking Tape.webp";
-import StretchFilm from "../assets/images/products/Stretch Film Roll.webp";
-
-const products = [
-  {
-    name: "Scotch Tape | Super Yellowish",
-    description:
-      "Strong and reliable tape for cartons, boxes and general packing.",
-    image: ScotchYellowish,
-  },
-  {
-    name: "Scotch Tape | Clear / Brown",
-    description:
-      "General purpose packing tape for home, shop and business use.",
-    image: ScotchClearBrown,
-  },
-  {
-    name: "Double Sided Foam Tape",
-    description:
-      "Strong double sided tape with foam for mounting and fixing.",
-    image: FoamTape,
-  },
-  {
-    name: "Double Sided Tissue Tape",
-    description:
-      "Thin and strong tape for clean and neat bonding.",
-    image: TissueTape,
-  },
-  {
-    name: "Masking Tape",
-    description:
-      "Ideal for painting, labeling and light packing work.",
-    image: MaskingTape,
-  },
-  {
-    name: "Stretch Film Roll",
-    description:
-      "Strong stretch film for wrapping and securing products.",
-    image: StretchFilm,
-  },
-];
+import { productCards } from "../app/products/product-data";
 
 function Products() {
   const sectionRef = useRef(null);
@@ -147,13 +103,14 @@ function Products() {
         </div>
 
         <div className="products-grid" ref={gridRef}>
-          {products.map((product, index) => (
+          {productCards.map((product, index) => (
             <ProductCard
               key={product.name}
               index={index}
               name={product.name}
               description={product.description}
               image={product.image}
+              href={`/products/${product.slug}`}
               className={`product-card-reveal ${
                 visibleCards.includes(index) ? "is-visible" : ""
               }`}

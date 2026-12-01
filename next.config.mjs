@@ -51,6 +51,15 @@ const nextConfig = {
       },
     ];
   },
+  async redirects() {
+    return [
+      {
+        source: "/products/scotch-packing-tape",
+        destination: "/#products",
+        permanent: true,
+      },
+    ];
+  },
 };
 
 export default nextConfig;

@@ -10,13 +10,13 @@ export const productCards = [
     name: "Scotch Tape | Super Yellowish",
     description: "Strong and reliable tape for cartons, boxes and general packing.",
     image: ScotchYellowish,
-    slug: "scotch-packing-tape",
+    slug: "scotch-tape-super-yellowish",
   },
   {
     name: "Scotch Tape | Clear / Brown",
     description: "General purpose packing tape for home, shop and business use.",
     image: ScotchClearBrown,
-    slug: "scotch-packing-tape",
+    slug: "scotch-tape-clear-brown",
   },
   {
     name: "Double Sided Foam Tape",
@@ -45,19 +45,35 @@ export const productCards = [
 ];
 
 export const productPages = {
-  "scotch-packing-tape": {
-    slug: "scotch-packing-tape",
-    name: "Scotch Packing Tape",
-    title: "Scotch Packing Tape Supplier in Karachi | Sindh Stationers",
+  "scotch-tape-super-yellowish": {
+    slug: "scotch-tape-super-yellowish",
+    name: "Scotch Tape Super Yellowish",
+    title: "Scotch Tape Super Yellowish in Karachi | Sindh Stationers",
     description:
-      "Ask Sindh Stationers in Karachi about Scotch packing tape in Super Yellowish, Clear and Brown options. Check current prices and available sizes on WhatsApp.",
+      "Sindh Stationers supplies Scotch Tape Super Yellowish in Karachi for packing cartons and boxes. Ask on WhatsApp for current prices and available sizes.",
     image: ScotchYellowish,
-    imageAlt: "Scotch packing tape in Super Yellowish, Clear and Brown options",
-    intro:
-      "Sindh Stationers supplies Scotch packing tape in Super Yellowish, Clear and Brown options. It is used for sealing cartons and boxes for packing.",
-    uses: "For everyday packing at home, in shops, offices, and businesses.",
-    variants: "Super Yellowish, Clear and Brown options are listed. Ask us about current sizes and availability.",
-    related: ["double-sided-foam-tape", "masking-tape", "stretch-film-roll"],
+    imageAlt: "Super Yellowish Scotch packing tape rolls",
+    summary: "Packing tape for cartons, boxes, and general packing.",
+    overview:
+      "Sindh Stationers supplies Scotch Tape Super Yellowish in Karachi for everyday packing.",
+    uses: "For sealing cartons and boxes at home, in shops, offices, and businesses.",
+    variants: "Super Yellowish. Ask us on WhatsApp about current sizes and availability.",
+    related: ["scotch-tape-clear-brown", "double-sided-foam-tape", "masking-tape"],
+  },
+  "scotch-tape-clear-brown": {
+    slug: "scotch-tape-clear-brown",
+    name: "Scotch Tape Clear / Brown",
+    title: "Scotch Tape Clear and Brown in Karachi | Sindh Stationers",
+    description:
+      "Find Scotch Tape in Clear or Brown options from Sindh Stationers in Karachi. Ask on WhatsApp for current prices and available sizes.",
+    image: ScotchClearBrown,
+    imageAlt: "Clear and Brown Scotch packing tape rolls",
+    summary: "General-purpose packing tape for everyday packing.",
+    overview:
+      "Sindh Stationers supplies Scotch Tape in Clear and Brown options for packing at home, in shops, and businesses.",
+    uses: "For general packing at home, in shops, offices, and businesses.",
+    variants: "Clear or Brown. Ask us on WhatsApp about current sizes and availability.",
+    related: ["scotch-tape-super-yellowish", "double-sided-foam-tape", "stretch-film-roll"],
   },
   "double-sided-foam-tape": {
     slug: "double-sided-foam-tape",
@@ -67,11 +83,12 @@ export const productPages = {
       "Find double sided foam tape from Sindh Stationers in Karachi for mounting and fixing. Contact us on WhatsApp for current prices and available sizes.",
     image: FoamTape,
     imageAlt: "Double sided foam tape supplied by Sindh Stationers",
-    intro:
-      "Double sided foam tape has adhesive on both sides with a foam layer. Sindh Stationers supplies it for mounting and fixing tasks.",
+    summary: "Double sided tape with foam for mounting and fixing.",
+    overview:
+      "Sindh Stationers supplies double sided foam tape in Karachi for mounting and fixing tasks.",
     uses: "For mounting and fixing where double sided foam tape is suitable.",
     variants: "Ask us on WhatsApp about current sizes and availability.",
-    related: ["double-sided-tissue-tape", "scotch-packing-tape", "masking-tape"],
+    related: ["double-sided-tissue-tape", "scotch-tape-clear-brown", "masking-tape"],
   },
   "double-sided-tissue-tape": {
     slug: "double-sided-tissue-tape",
@@ -81,11 +98,12 @@ export const productPages = {
       "Ask Sindh Stationers in Karachi about double sided tissue tape for neat bonding. Contact us on WhatsApp for current prices and available sizes.",
     image: TissueTape,
     imageAlt: "Double sided tissue tape supplied by Sindh Stationers",
-    intro:
-      "Double sided tissue tape is a thin tape with adhesive on both sides. Sindh Stationers supplies it for neat bonding.",
+    summary: "Thin double sided tape for neat bonding.",
+    overview:
+      "Sindh Stationers supplies double sided tissue tape in Karachi for neat bonding tasks.",
     uses: "For bonding tasks where a thin, double sided tape is suitable.",
     variants: "Ask us on WhatsApp about current sizes and availability.",
-    related: ["double-sided-foam-tape", "masking-tape", "scotch-packing-tape"],
+    related: ["double-sided-foam-tape", "masking-tape", "scotch-tape-super-yellowish"],
   },
   "masking-tape": {
     slug: "masking-tape",
@@ -95,11 +113,12 @@ export const productPages = {
       "Buy masking tape from Sindh Stationers in Karachi for painting, labeling and light packing. Ask on WhatsApp for current prices and available sizes.",
     image: MaskingTape,
     imageAlt: "Masking tape supplied by Sindh Stationers",
-    intro:
-      "Sindh Stationers supplies masking tape for painting, labeling and light packing work.",
+    summary: "Masking tape for painting, labeling, and light packing.",
+    overview:
+      "Sindh Stationers supplies masking tape in Karachi for painting, labeling, and light packing work.",
     uses: "For painting, labeling and light packing work.",
     variants: "Ask us on WhatsApp about current sizes and availability.",
-    related: ["double-sided-tissue-tape", "scotch-packing-tape", "stretch-film-roll"],
+    related: ["double-sided-tissue-tape", "scotch-tape-clear-brown", "stretch-film-roll"],
   },
   "stretch-film-roll": {
     slug: "stretch-film-roll",
@@ -109,11 +128,12 @@ export const productPages = {
       "Find stretch film rolls from Sindh Stationers in Karachi for wrapping and securing products. Ask on WhatsApp for current prices and available sizes.",
     image: StretchFilm,
     imageAlt: "Stretch film roll supplied by Sindh Stationers",
-    intro:
-      "Stretch film is used to wrap and secure products. Sindh Stationers supplies stretch film rolls in Karachi.",
+    summary: "Stretch film rolls for wrapping and securing products.",
+    overview:
+      "Sindh Stationers supplies stretch film rolls in Karachi for wrapping and securing products.",
     uses: "For wrapping and securing products during packing.",
     variants: "Ask us on WhatsApp about current sizes and availability.",
-    related: ["scotch-packing-tape", "masking-tape", "double-sided-foam-tape"],
+    related: ["scotch-tape-super-yellowish", "masking-tape", "double-sided-foam-tape"],
   },
 };
 

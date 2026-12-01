@@ -2,6 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import Button from "../../../components/Button";
+import darkLogo from "../../../assets/logos/Sindh Stationers Logo (Dark).svg";
 import styles from "./product-page.module.css";
 import { productPages, productSlugs } from "../product-data";
 
@@ -73,9 +74,15 @@ export default async function ProductPage({ params }) {
       />
       <header className={styles.header}>
         <Link className={styles.brand} href="/" aria-label="Sindh Stationers home">
-          Sindh Stationers
+          <Image
+            src={darkLogo}
+            alt="Sindh Stationers"
+            width={183}
+            height={48}
+            priority
+          />
         </Link>
-        <Link className={styles.headerLink} href="/#products">All products</Link>
+        <Link className={styles.headerLink} href="/#products">All Products</Link>
       </header>
 
       <div className={styles.container}>
@@ -93,6 +100,7 @@ export default async function ProductPage({ params }) {
               className={styles.image}
               src={product.image}
               alt={product.imageAlt}
+              fill
               priority
               sizes="(max-width: 760px) 100vw, 50vw"
             />
@@ -100,30 +108,38 @@ export default async function ProductPage({ params }) {
           <div className={styles.content}>
             <p className={styles.eyebrow}>PACKAGING SUPPLIES · KARACHI</p>
             <h1 className={styles.title}>{product.name}</h1>
-            <p className={styles.intro}>{product.intro}</p>
-
-            <div className={styles.details}>
-              <section>
-                <h2>Common uses</h2>
-                <p>{product.uses}</p>
-              </section>
-              <section>
-                <h2>Options and availability</h2>
-                <p>{product.variants}</p>
-              </section>
-              <section>
-                <h2>Ordering in Karachi</h2>
-                <p>
-                  Ask for the current price on WhatsApp. Single rolls and cartons are available, with no minimum order. Delivery charges depend on the delivery area.
-                </p>
-              </section>
+            <p className={styles.intro}>{product.summary}</p>
+            <div className={styles.variants}>
+              <span>Options and sizes</span>
+              <p>{product.variants}</p>
             </div>
 
-            <Button href={whatsappLink} variant="forest" external>
-              Ask Current Price
+            <Button className={styles.cta} href={whatsappLink} variant="forest" external>
+              Ask Current Price on WhatsApp
             </Button>
             <p className={styles.location}>Sindh Stationers supplies customers across Karachi, Pakistan.</p>
           </div>
+        </section>
+
+        <section className={styles.details} aria-label={`${product.name} details`}>
+          <article>
+            <h2>Product Overview</h2>
+            <p>{product.overview}</p>
+          </article>
+          <article>
+            <h2>Common Uses</h2>
+            <p>{product.uses}</p>
+          </article>
+          <article>
+            <h2>Options and Sizes</h2>
+            <p>{product.variants}</p>
+          </article>
+          <article>
+            <h2>Ordering in Karachi</h2>
+            <p>
+              Ask for the current price on WhatsApp. Single rolls and cartons are available, with no minimum order. Delivery charges depend on the delivery area.
+            </p>
+          </article>
         </section>
 
         <section className={styles.related} aria-labelledby="related-products-heading">

@@ -280,22 +280,17 @@
   width: 669px;
   height: auto;
 
-  transform: translateX(-50%);
+  transform: translateX(-50%) translateY(16px);
   object-fit: contain;
   pointer-events: none;
 
   filter: brightness(0.78) saturate(0.92);
 
-  clip-path: inset(100% 0 0 0);
-
-  animation: hero-box-reveal 1.4s
-    cubic-bezier(0.76, 0, 0.24, 1) 1.2s both;
+  transition: transform 1.4s cubic-bezier(0.76, 0, 0.24, 1);
 }
 
-@keyframes hero-box-reveal {
-  to {
-    clip-path: inset(0 0 0 0);
-  }
+.hero-loaded .hero-box-main {
+  transform: translateX(-50%) translateY(0);
 }
 
 /* ==============================
@@ -421,8 +416,8 @@
   }
 
   .hero-box-main {
-    clip-path: none;
-    animation: none;
+    transform: translateX(-50%);
+    transition: none;
   }
 
   .hero-letter,

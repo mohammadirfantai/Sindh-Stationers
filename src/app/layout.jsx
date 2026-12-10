@@ -19,9 +19,9 @@ const geist = localFont({
 });
 
 const siteUrl = new URL("https://sindhstationers.com/");
-const pageTitle = "Packing Tape Supplier in Karachi | Sindh Stationers";
+const pageTitle = "Sindh Stationers | Packing Tape Supplier in Karachi";
 const pageDescription =
-  "Looking for packing tape in Karachi? Sindh Stationers supplies Scotch tape, double sided tape, masking tape and stretch film. Ask current prices on WhatsApp.";
+  "Sindh Stationers supplies packing tape in Karachi, including Scotch, double-sided, masking and stretch film rolls. Ask for current prices and available sizes on WhatsApp.";
 
 export const metadata = {
   metadataBase: siteUrl,

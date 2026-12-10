@@ -27,7 +27,7 @@ const schema = {
       telephone: "+92 300 2279528",
       email: "sindhstationers@gmail.com",
       description:
-        "Packing tape and packaging supplies for homes, shops, businesses, and online sellers across Karachi, Pakistan.",
+        "Sindh Stationers supplies packing tape in Karachi, including Scotch, double-sided, masking and stretch film rolls.",
       areaServed: karachiServiceArea,
     },
     {
